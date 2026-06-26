@@ -1,0 +1,45 @@
+# ---- Node / JavaScript ----
+node_modules/
+**/node_modules/
+npm-debug.*
+yarn-error.log
+.pnp.*
+
+# ---- Expo (mobile/) ----
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+.expo/
+
+# ---- Vite (raíz) ----
+dist/
+dist-ssr/
+*.local
+
+# ---- Android (android/) ----
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+android/local.properties
+android/*.iml
+android/.idea/
+
+# ---- Builds / binarios ----
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ---- Sistema ----
+.DS_Store
+Thumbs.db
+*.log
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp

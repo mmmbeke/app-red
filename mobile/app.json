@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "RED Cerca",
+    "slug": "red-cerca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#070C1A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cl.redcerca.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#070C1A"
+      },
+      "package": "cl.redcerca.app"
+    }
+  }
+}
